@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f5ff">
+    <title>Shrinkr — Shorten Your Links</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">shrinkr<span>.</span></a>
+        <span class="nav-tag">URL SHORTENER</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="hero-badge">✦ SIMPLE. SHORT. SMART.</div>
+            <h1>Short links.<br><span>Big possibilities.</span></h1>
+            <p>Turn long, messy URLs into clean, shareable links in seconds.</p>
+        </section>
+
+        <section class="shortener-card">
+            <div class="section-heading">
+                <h2>Shorten your URL</h2>
+                <p>Paste your long link below to get started.</p>
+            </div>
+
+            <form id="shortenForm">
+                <label for="originalUrl">Your long URL</label>
+                <input
+                    type="url"
+                    id="originalUrl"
+                    placeholder="https://example.com/your-very-long-link"
+                    required
+                >
+
+                <label for="customCode">Custom short code <span>(optional)</span></label>
+                <input
+                    type="text"
+                    id="customCode"
+                    placeholder="my-custom-link"
+                    maxlength="20"
+                >
+
+                <button type="submit" id="shortenBtn">
+                    Shorten URL <span>→</span>
+                </button>
+            </form>
+
+            <div id="resultBox" class="result-box hidden">
+                <p>Your shortened link is ready!</p>
+                <div class="result-link">
+                    <a id="shortUrl" href="#" target="_blank" rel="noopener noreferrer"></a>
+                    <button id="copyBtn" type="button">Copy</button>
+                </div>
+            </div>
+
+            <p id="message" class="message" role="status"></p>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-icon">🔗</span>
+                <p>Total links</p>
+                <h3 id="totalLinks">0</h3>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">👆</span>
+                <p>Total clicks</p>
+                <h3 id="totalClicks">0</h3>
+            </div>
+        </section>
+
+        <section class="links-section">
+            <div class="links-heading">
+                <div>
+                    <h2>Your links</h2>
+                    <p>Manage and track your shortened URLs.</p>
+                </div>
+                <button id="refreshBtn" type="button" class="refresh-btn">↻ Refresh</button>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>SHORT LINK</th>
+                            <th>ORIGINAL URL</th>
+                            <th>CLICKS</th>
+                            <th>CREATED</th>
+                        </tr>
+                    </thead>
+                    <tbody id="linksTable">
+                        <tr>
+                            <td colspan="4" class="empty-state">Loading your links...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with care · Shrinkr © 2027</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -33,6 +33,7 @@ Shrinkr is a simple and modern URL shortener built using Node.js, Express.js and
 
 ## Project Structure
 
+```text
 Shrinkr/
 ├── models/
 │   └── Url.js
@@ -49,6 +50,7 @@ Shrinkr/
 ├── package-lock.json
 ├── README.md
 └── server.js
+```
 
 ## Screenshots
 

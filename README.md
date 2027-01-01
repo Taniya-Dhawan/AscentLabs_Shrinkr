@@ -1,7 +1,12 @@
-
 # Shrinkr — URL Shortener
 
 Shrinkr is a simple and modern URL shortener built using Node.js, Express.js and MongoDB. It converts long URLs into short, shareable links and tracks the number of clicks on each link.
+
+## Live Demo
+
+**Live Website:** https://shrinkr-k92b.onrender.com/
+
+**GitHub Repository:** https://github.com/Taniya-Dhawan/AscentLabs_Shrinkr
 
 ## Features
 
@@ -28,7 +33,6 @@ Shrinkr is a simple and modern URL shortener built using Node.js, Express.js and
 
 ## Project Structure
 
-```text
 Shrinkr/
 ├── models/
 │   └── Url.js
@@ -36,59 +40,66 @@ Shrinkr/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
-├── .env
+├── screenshots/
+│   ├── shrinkr-homepage.png
+│   ├── shrinkr-dashboard.png
+│   └── shrinkr-result.png
 ├── .gitignore
 ├── package.json
 ├── package-lock.json
 ├── README.md
 └── server.js
-```
+
+## Screenshots
+
+### Homepage
+![Shrinkr Homepage](screenshots/shrinkr-homepage.png)
+
+### Dashboard and Click Tracking
+![Shrinkr Dashboard](screenshots/shrinkr-dashboard.png)
+
+### Shortened URL Result
+![Shrinkr Result](screenshots/shrinkr-result.png)
+
+
 
 ## How to Run Locally
 
 1. Clone this repository:
 
-```bash
-git clone YOUR_REPOSITORY_URL
-```
+   git clone https://github.com/Taniya-Dhawan/AscentLabs_Shrinkr.git
 
 2. Open the project folder:
 
-```bash
-cd AscentLabs_Shrinkr
-```
+   cd AscentLabs_Shrinkr
 
 3. Install dependencies:
 
-```bash
-npm install
-```
+   npm install
 
-4. Create a `.env` file in the root folder:
+4. Create a .env file in the root folder:
 
-```env
-PORT=5000
-MONGO_URI=YOUR_MONGODB_CONNECTION_STRING
-```
+   PORT=5000
+   MONGO_URI=YOUR_MONGODB_CONNECTION_STRING
 
 5. Start the application:
 
-```bash
-npm start
-```
+   npm start
 
 6. Open your browser:
 
-```text
-http://localhost:5000
-```
+   http://localhost:5000
 
 ## Database
 
 MongoDB Atlas is used to store original URLs, short codes, click counts and creation dates.
 
+## Deployment
+
+The application is deployed using Render, with MongoDB Atlas as the database.
+
 ## Author
 
-Taniya Dhawan
+**Taniya Dhawan**
 
 **Project:** Ascent Labs Internship — Shrinkr

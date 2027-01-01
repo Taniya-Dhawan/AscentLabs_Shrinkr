@@ -55,14 +55,13 @@ Shrinkr/
 ## Screenshots
 
 ### Homepage
-![Shrinkr Homepage](screenshots/shrinkr-homepage.png)
+![Shrinkr Homepage](screenshots/shrinkr-homepage.png.png)
 
-### Dashboard and Click Tracking
-![Shrinkr Dashboard](screenshots/shrinkr-dashboard.png)
+### Dashboard
+![Shrinkr Dashboard](screenshots/shrinkr-dashboard.png.png)
 
 ### Shortened URL Result
-![Shrinkr Result](screenshots/shrinkr-result.png)
-
+![Shrinkr Result](screenshots/shrinkr-result.png.png)
 
 
 ## How to Run Locally
